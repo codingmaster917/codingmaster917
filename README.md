@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi 👋, I'm Ishika Panchal
 
-<!--
-**codingmaster917/codingmaster917** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Data Analyst
 
-Here are some ideas to get you started:
+🎓 MBA Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Skills
+
+* Excel
+* SQL
+* Power BI
+* Python (Learning)
+
+📊 Projects
+
+* Vrinda Store Annual Report (Excel)
+* Superstore Dashboard (Power BI)
+* Power BI Dashboard
+
+📍 Delhi NCR, India
+
+🔗 LinkedIn:
+https://www.linkedin.com/in/ishika-panchal-0b3b10308
+
+💼 Open to Data Analyst Opportunities
