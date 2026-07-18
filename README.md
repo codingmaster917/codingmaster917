@@ -9,7 +9,6 @@
 * Excel
 * SQL
 * Power BI
-* Python (Learning)
 * VBA 
 
 📊 Projects
