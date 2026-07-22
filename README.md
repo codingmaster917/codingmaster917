@@ -16,6 +16,7 @@
 * Vrinda Store Annual Report (Excel)
 * Superstore Dashboard (Power BI)
 * Power BI Dashboard
+* Motorola Sales Dashboard (Power BI)
 
 📍 Delhi NCR, India
 
